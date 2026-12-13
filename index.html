@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Library Management</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, Arial, sans-serif; line-height: 1.6; color: #1f2933; background: #f7f9fb; }
+    header { background: #1b4332; color: #fff; padding: 26px 8%; }
+    header p { margin: 4px 0 0; opacity: .85; }
+    nav { background: #2d6a4f; padding: 12px 8%; position: sticky; top: 0; }
+    nav a { color: #fff; text-decoration: none; font-weight: 600; margin-right: 22px; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 40px 8%; max-width: 1100px; }
+    h2 { color: #1b4332; margin-top: 0; border-bottom: 2px solid #d8f3dc; padding-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; margin-top: 12px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e4e7eb; }
+    th { background: #d8f3dc; color: #1b4332; }
+    .available { color: #2d6a4f; font-weight: 600; }
+    .borrowed { color: #9b2226; font-weight: 600; }
+    form label { display: block; max-width: 420px; margin-bottom: 14px; }
+    form input, form textarea { display: block; width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #cbd2d9; border-radius: 4px; font: inherit; }
+    button { padding: 10px 18px; background: #1b4332; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+    footer { background: #1b4332; color: #fff; padding: 18px 8%; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Online Library</h1>
+    <p>Cloud Computing Practical &mdash; Library Management System</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#books">Available Books</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Home</h2>
+    <p>Welcome to the Online Library. This portal lets students search the catalogue,
+       check which titles are available, and reserve books for collection.</p>
+    <p>Opening hours: Monday to Friday, 09:00&ndash;17:00.</p>
+  </section>
+
+  <section id="books">
+    <h2>Available Books</h2>
+    <table>
+      <thead>
+        <tr><th>Title</th><th>Author</th><th>Category</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Cloud Computing Concepts</td><td>J. Smith</td><td>Computing</td><td class="available">Available</td></tr>
+        <tr><td>Learning GitHub Actions</td><td>A. Khan</td><td>DevOps</td><td class="available">Available</td></tr>
+        <tr><td>HTML and CSS Foundations</td><td>M. Ali</td><td>Web</td><td class="borrowed">Borrowed</td></tr>
+        <tr><td>Database Systems</td><td>R. Elmasri</td><td>Data</td><td class="available">Available</td></tr>
+        <tr><td>Docker in Practice</td><td>I. Miell</td><td>DevOps</td><td class="available">Available</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: library@university.example</p>
+    <p>Phone: +00 000 000 0000</p>
+    <form>
+      <label>Your name <input type="text" name="name"></label>
+      <label>Your email <input type="email" name="email"></label>
+      <label>Message <textarea name="message" rows="4"></textarea></label>
+      <button type="submit">Send message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Department of Computer Science &mdash; Online Library Management</p>
+  </footer>
+</body>
+</html>
